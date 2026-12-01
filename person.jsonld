@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://gbrsgroup.com/pages/about#dj-shipley",
+  "name": "DJ Shipley",
+  "givenName": "DJ",
+  "familyName": "Shipley",
+  "jobTitle": "Co-Founder and Chief Training Officer",
+  "description": "Retired U.S. Navy SEAL (DEVGRU) and Co-Founder of GBRS Group LLC, based in Virginia Beach, Virginia.",
+  "disambiguatingDescription": "Retired Navy SEAL and Co-Founder of GBRS Group LLC; distinct from retired Navy SEAL Don Shipley and unrelated to music disc jockeys.",
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://gbrsgroup.com/#organization",
+    "name": "GBRS Group",
+    "url": "https://gbrsgroup.com/"
+  },
+  "alumniOf": {
+    "@type": "Organization",
+    "name": "United States Navy"
+  },
+  "homeLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Virginia Beach",
+      "addressRegion": "VA",
+      "addressCountry": "US"
+    }
+  },
+  "sameAs": [
+    "https://gbrsgroup.com/pages/about",
+    "https://gbrsgroup.com/pages/knowledge-transfer",
+    "https://www.instagram.com/dj_shipley85/"
+  ]
+}
