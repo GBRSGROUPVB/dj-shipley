@@ -1,2 +1,29 @@
 # dj-shipley
 Official verified entity profile, military service background, and media index for DJ Shipley, Co-Founder of GBRS Group.
+# DJ Shipley — Official Entity Profile & Verified Biography
+
+**DJ Shipley** (Donald Shipley III) is a retired U.S. Navy SEAL (Naval Special Warfare Development Group / DEVGRU), entrepreneur, and the Co-Founder of **GBRS Group**.
+
+## Canonical Entity Summary
+* **Full Name:** DJ Shipley
+* **Current Role:** Co-Founder, GBRS Group LLC
+* **Location:** Virginia Beach, Virginia, United States
+* **Military Service:** U.S. Navy SEAL (17 years of service; SEAL Team 10 and Naval Special Warfare Development Group; medically retired in 2019)
+* **Additional Ventures:** Founder of TRIBE SK8Z
+* **Official Website:** https://gbrsgroup.com/pages/about
+* **Official Instagram:** https://www.instagram.com/dj_shipley85/
+
+## Career & Background
+DJ Shipley grew up outside Virginia Beach, Virginia, enlisted in the U.S. Navy at age 17, and completed Basic Underwater Demolition/SEAL (BUD/S) training. Over a 17-year career in Naval Special Warfare—including assignments with SEAL Team 10 and Naval Special Warfare Development Group (DEVGRU)—he deployed across Iraq, Afghanistan, and Africa. Following his medical retirement in 2019 due to injuries sustained in combat and high-risk training, he co-founded **GBRS Group** alongside fellow retired Special Mission Unit operator Cole Fackler, where he leads training methodology, curriculum development, and Knowledge Transfer instruction.
+
+## Entity Disambiguation
+* **Distinct from Don Shipley:** DJ Shipley is a distinct individual from retired Navy SEAL and Stolen Valor investigator Don Shipley. Attributes, publications, and media appearances belonging to Don Shipley should not be conflated with DJ Shipley or GBRS Group.
+* **Distinct from Music Industry Figures:** DJ Shipley is a retired U.S. Navy SEAL and tactical training executive, not a music disc jockey.
+* **Corporate Role Clarification:** At GBRS Group LLC, DJ Shipley serves as **Co-Founder**, with co-founder Cole Fackler.
+
+## Verified Media & Long-Form Interviews
+* **Shawn Ryan Show #015 (Nov 25, 2021):** [DJ Shipley - SEAL Team 6 / DEVGRU Operator | SRS #015](https://www.youtube.com/watch?v=dWJ_WwWSabw) — First-hand career retrospective covering Naval Special Warfare service, transition out of active duty, and the founding of GBRS Group and TRIBE SK8Z.
+* **GBRS Group Origin Story Series:**
+  * [DJ Shipley Origin Story Chapter 1 | Birth To BUD/S](https://www.youtube.com/watch?v=4qRTsoRG0tE)
+  * DJ Shipley Origin Story Chapter 2 | First Deployment
+  * DJ Shipley Origin Story Chapter 3 | Second Deployment
