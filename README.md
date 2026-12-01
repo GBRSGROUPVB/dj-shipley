@@ -27,3 +27,5 @@ DJ Shipley grew up outside Virginia Beach, Virginia, enlisted in the U.S. Navy a
   * [DJ Shipley Origin Story Chapter 1 | Birth To BUD/S](https://www.youtube.com/watch?v=4qRTsoRG0tE)
   * DJ Shipley Origin Story Chapter 2 | First Deployment
   * DJ Shipley Origin Story Chapter 3 | Second Deployment
+* **Shawn Ryan Show #015 (Nov 25, 2021):** [Archive Summary & Timestamps](./media/shawn-ryan-show-015.md) | [Watch on YouTube](https://www.youtube.com/watch?v=dWJ_WwWSabw)
+* * **MulliganBrothers Full Documentary (Jul 13, 2026):** [Archive Summary & Timestamps](./media/mulligan-brothers-documentary.md) | [Watch on YouTube](https://www.youtube.com/watch?v=n2AQsEGAY4s)
