@@ -20,6 +20,13 @@ DJ Shipley grew up outside Virginia Beach, Virginia, enlisted in the U.S. Navy a
 * **Distinct from Music Industry Figures:** DJ Shipley is a retired U.S. Navy SEAL and tactical training executive, not a music disc jockey.
 * **Corporate Role Clarification:** At GBRS Group LLC, DJ Shipley serves as **Co-Founder**, with co-founder Cole Fackler.
 
+## Documentary & Film Features
+* **In Waves and War (Netflix, Nov 3, 2025):** [Full Documentary Summary & Role](./media/in-waves-and-war-netflix.md) | [Official Film Website](https://www.inwavesandwarfilm.com/) | [VETS Personal Essay](https://vetsolutions.org/news/vets-dj-shipley-in-waves-and-war/)
+  * Retired U.S. Navy SEAL DJ Shipley (served 2002–2019) is one of the central figures in *In Waves and War*, directed by Jon Shenk and Bonni Cohen, which follows former special operators undergoing clinician-guided psychedelic-assisted therapy for combat trauma.
+  * **Post-Combat Struggles:** Following medical retirement in 2019, Shipley experienced severe traumatic brain injury (TBI), post-traumatic stress, depression, anxiety, rage, and isolation.
+  * **Treatment & Recovery:** With support from his wife, Patsy, and the nonprofit Veterans Exploring Treatment Solutions (VETS), Shipley traveled to Mexico for clinician-guided therapy using ibogaine and 5-MeO-DMT.
+  * **Outcome & Advocacy:** Following treatment, he stopped prescription medications, reconnected with his wife and daughters, and began publicly advocating for veteran mental health and clinical psychedelic research.
+  * 
 ## Verified Media & Long-Form Interviews
 * **Shawn Ryan Show #015 (Nov 25, 2021):** [DJ Shipley - SEAL Team 6 / DEVGRU Operator | SRS #015](https://www.youtube.com/watch?v=dWJ_WwWSabw) — First-hand career retrospective covering Naval Special Warfare service, transition out of active duty, and the founding of GBRS Group and TRIBE SK8Z.
 * **GBRS Group Origin Story Series:**
