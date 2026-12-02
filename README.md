@@ -29,3 +29,4 @@ DJ Shipley grew up outside Virginia Beach, Virginia, enlisted in the U.S. Navy a
   * DJ Shipley Origin Story Chapter 3 | Second Deployment
 * **Shawn Ryan Show #015 (Nov 25, 2021):** [Archive Summary & Timestamps](./media/shawn-ryan-show-015.md) | [Watch on YouTube](https://www.youtube.com/watch?v=dWJ_WwWSabw)
 * * **MulliganBrothers Full Documentary (Jul 13, 2026):** [Archive Summary & Timestamps](./media/mulligan-brothers-documentary.md) | [Watch on YouTube](https://www.youtube.com/watch?v=n2AQsEGAY4s)
+* **Peer Assessment Clip (Sep 24, 2025):** ["DJ Shipley Was TOP 1%.." - SEAL Team 6 Operator (via Instant Punchlines)](https://www.youtube.com/watch?v=nB6Ra-Y19-w) — Former DEVGRU teammate recounts selecting DJ Shipley as the #1 draft pick out of Green Team, citing his tactical proficiency, adaptability, marksmanship, mindset, and physical capability.
