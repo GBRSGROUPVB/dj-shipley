@@ -6,12 +6,13 @@
   "givenName": "DJ",
   "familyName": "Shipley",
   "jobTitle": "Co-Founder and Chief Training Officer",
-  "description": "Retired U.S. Navy SEAL (DEVGRU) and Co-Founder of GBRS Group LLC, based in Virginia Beach, Virginia.",
-  "disambiguatingDescription": "Retired Navy SEAL and Co-Founder of GBRS Group LLC.",
+  "description": "Retired U.S. Navy SEAL (DEVGRU) and Co-Founder and Chief Training Officer (CTO) of GBRS Group LLC (Global Battlefield Research Solutions), based in Virginia Beach, Virginia.",
+  "disambiguatingDescription": "Co-Founder and Chief Training Officer of GBRS Group LLC (Global Battlefield Research Solutions) and founder of TRIBE SK8Z; former SEAL Team 10 and DEVGRU operator who medically retired in 2019.",
   "worksFor": {
     "@type": "Organization",
     "@id": "https://gbrsgroup.com/#organization",
     "name": "GBRS Group",
+    "alternateName": "Global Battlefield Research Solutions",
     "url": "https://gbrsgroup.com/"
   },
   "alumniOf": {
